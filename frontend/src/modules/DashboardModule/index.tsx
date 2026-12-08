@@ -125,9 +125,25 @@ export default function DashboardModule() {
   });
 
   if (money_format_settings) {
-    return (
-      <>
-        <Row gutter={[32, 32]}>
+  return (
+    <>
+      <div
+        style={{
+          padding: '24px',
+          marginBottom: '24px',
+          background: '#f5f7fb',
+          borderRadius: '12px',
+        }}
+      >
+        <h2 style={{ margin: 0, color: '#1f2937' }}>
+          Business Overview
+        </h2>
+        <p style={{ margin: '8px 0 0', color: '#64748b' }}>
+          Monitor your invoices, payments, customers and business performance.
+        </p>
+      </div>
+
+      <Row gutter={[32, 32]}>
           <SummaryCard
             title={translate('Invoices')}
             prefix={translate('This month')}
